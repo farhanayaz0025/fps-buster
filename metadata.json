@@ -1,0 +1,6 @@
+{
+  "name": "VYTRON FPS BOOSTER",
+  "description": "Real-time FPS optimization dashboard, emulator hardware profiler, and downloadable Windows PySide6 desktop application for Free Fire Android emulators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
